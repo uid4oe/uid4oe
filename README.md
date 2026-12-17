@@ -11,6 +11,7 @@
 
 | | Project | Description |
 |---|---|---|
+| 🧊 | [**learn**](https://learn.uid4oe.dev/) | Interactive 3D courses and explorations across physics, engineering, optics, biology, and astronomy |
 | 🌊 | [**usefulwaves**](https://usefulwaves.com/) | On-device dictation, text actions, and meeting capture for macOS. [Releases](https://github.com/uid4oe/usefulwaves-releases/releases) |
 | 🧠 | [**insight-swarm**](https://github.com/uid4oe/insight-swarm) | Emergent multi-agent intelligence via shared knowledge graph |
 | ⚡ | [**agent-crud**](https://github.com/uid4oe/agent-crud) | Router-and-delegate multi-agent architecture for CRUD operations |
