@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>List learn first in Recent Projects · Implementation review</title><style>:root {
+  color-scheme: light;
+  --ink: #192e2a;
+  --muted: #485d56;
+  --line: #ccd6cf;
+  --accent: #175a4d;
+  --warning: #794811;
+  --danger: #8f3027;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f9f9f5;
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 70rem;
+  margin: auto;
+  padding: 2rem clamp(1rem, 5vw, 4rem) 4rem;
+  overflow-wrap: anywhere;
+}
+
+header {
+  border-top: .25rem solid var(--accent);
+  padding: 1rem 0 1.3rem;
+}
+
+h1, h2, h3, p, ul, dl { margin: 0; }
+h1 {
+  font: 500 clamp(2rem, 4vw, 3rem)/1.13 Georgia, serif;
+  margin-top: .4rem;
+  text-wrap: pretty;
+}
+h2 {
+  font-size: 1.05rem;
+  margin-bottom: .6rem;
+}
+h3, dt { font-size: .9rem; font-weight: 650; }
+h3 { margin: 1rem 0 .25rem; }
+p, li, dd, h1 { white-space: pre-wrap; }
+
+.label, .scope, .muted, dt, small { color: var(--muted); }
+.label, .scope { font-size: .875rem; font-weight: 600; }
+.scope { margin-bottom: .35rem; }
+.intent { font-weight: 600; margin-bottom: .5rem; }
+
+section { border-top: 1px solid var(--line); padding: 1rem 0; }
+
+.overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem 2rem;
+}
+
+aside {
+  background: #faf1df;
+  border-inline-start: .25rem solid var(--warning);
+  padding: .65rem 1rem;
+  margin-bottom: .8rem;
+}
+aside h2 { margin-bottom: .2rem; }
+
+ul { padding-inline-start: 1.2rem; }
+li + li { margin-top: .3rem; }
+.entries, .proof { padding: 0; list-style: none; }
+.entries li { border-top: 1px solid var(--line); padding-top: .45rem; margin-top: .45rem; }
+.proof li + li { margin-top: .6rem; }
+.result {
+  display: inline-block;
+  font-size: .85rem;
+  font-weight: 650;
+  margin-inline-end: .55rem;
+}
+.failed { color: var(--danger); }
+.pending, .unavailable { color: var(--warning); }
+.passed { color: var(--accent); }
+
+dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  gap: .15rem .65rem;
+  margin-bottom: .35rem;
+}
+dd { font-size: .85rem; margin: 0; }
+code { font: .78rem/1.5 ui-monospace, monospace; }
+small { display: block; font-size: .8rem; }
+.diff { font-size: .85rem; }
+
+@media (max-width: 52rem) {
+  .overview { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 27rem) {
+  main { padding-top: 1rem; }
+  dl { display: block; }
+  dd { margin-bottom: .45rem; }
+}
+
+@media print {
+  body { background: white; }
+  main { max-width: none; padding: 0; }
+  h2, h3 { break-after: avoid; }
+  li { break-inside: avoid; }
+}
+</style></head>
+<body><main><header><p class="label">Implementation review</p><h1>List learn first in Recent Projects</h1></header>
+
+<section class="overview" aria-label="Project proof and compared revisions">
+<div><h2>Project test proof</h2><ul class="proof"><li><strong class="unavailable">Unavailable</strong><p>No shared project workspace is configured.</p></li></ul></div>
+<div><h2>Compared revisions</h2><dl><dt>Change head</dt><dd><code>cda7d25fc3920b6ee66ac4baef0f0387e9ced030</code></dd><dt>Change base</dt><dd><code>24bdf6968bf825f6792d76261f4ffb63c77ba77c</code></dd><dt>Test policy revision</dt><dd>Unrecorded</dd></dl><p class="muted diff">1 file changed, 1 insertion(+)</p></div>
+</section>
+<section class="overview" aria-label="Reported evidence">
+<div><h2>Reported acceptance</h2><p class="scope">Revision unrecorded</p>
+<p>No acceptance checks recorded.</p></div>
+<div><h2>Cold review</h2><p class="scope">Revision unrecorded</p><p class="muted">No reviewer verdict recorded.</p></div>
+</section>
+
+<section><h2>Reported outcome</h2><p class="intent">Add https://learn.uid4oe.dev/ as the first row in the Recent Projects table.</p><p class="muted">No outcome recorded.</p></section>
+
+
+
+<section><h2>Implementation</h2>
+<ul><li>List learn first in Recent Projects</li></ul>
+
+
+</section>
+</main></body></html>
