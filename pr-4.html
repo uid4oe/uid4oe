@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Update profile card image and link to match website copy · Implementation review</title><style>:root {
+  color-scheme: light;
+  --ink: #192e2a;
+  --muted: #485d56;
+  --line: #ccd6cf;
+  --accent: #175a4d;
+  --warning: #794811;
+  --danger: #8f3027;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f9f9f5;
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 70rem;
+  margin: auto;
+  padding: 2rem clamp(1rem, 5vw, 4rem) 4rem;
+  overflow-wrap: anywhere;
+}
+
+header {
+  border-top: .25rem solid var(--accent);
+  padding: 1rem 0 1.3rem;
+}
+
+h1, h2, h3, p, ul, dl { margin: 0; }
+h1 {
+  font: 500 clamp(2rem, 4vw, 3rem)/1.13 Georgia, serif;
+  margin-top: .4rem;
+  text-wrap: pretty;
+}
+h2 {
+  font-size: 1.05rem;
+  margin-bottom: .6rem;
+}
+h3, dt { font-size: .9rem; font-weight: 650; }
+h3 { margin: 1rem 0 .25rem; }
+p, li, dd, h1 { white-space: pre-wrap; }
+
+.label, .scope, .muted, dt, small { color: var(--muted); }
+.label, .scope { font-size: .875rem; font-weight: 600; }
+.scope { margin-bottom: .35rem; }
+.intent { font-weight: 600; margin-bottom: .5rem; }
+
+section { border-top: 1px solid var(--line); padding: 1rem 0; }
+
+.overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem 2rem;
+}
+
+aside {
+  background: #faf1df;
+  border-inline-start: .25rem solid var(--warning);
+  padding: .65rem 1rem;
+  margin-bottom: .8rem;
+}
+aside h2 { margin-bottom: .2rem; }
+
+ul { padding-inline-start: 1.2rem; }
+li + li { margin-top: .3rem; }
+.entries, .proof { padding: 0; list-style: none; }
+.entries li { border-top: 1px solid var(--line); padding-top: .45rem; margin-top: .45rem; }
+.proof li + li { margin-top: .6rem; }
+.result {
+  display: inline-block;
+  font-size: .85rem;
+  font-weight: 650;
+  margin-inline-end: .55rem;
+}
+.failed { color: var(--danger); }
+.pending, .unavailable { color: var(--warning); }
+.passed { color: var(--accent); }
+
+dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  gap: .15rem .65rem;
+  margin-bottom: .35rem;
+}
+dd { font-size: .85rem; margin: 0; }
+code { font: .78rem/1.5 ui-monospace, monospace; }
+small { display: block; font-size: .8rem; }
+.diff { font-size: .85rem; }
+
+@media (max-width: 52rem) {
+  .overview { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 27rem) {
+  main { padding-top: 1rem; }
+  dl { display: block; }
+  dd { margin-bottom: .45rem; }
+}
+
+@media print {
+  body { background: white; }
+  main { max-width: none; padding: 0; }
+  h2, h3 { break-after: avoid; }
+  li { break-inside: avoid; }
+}
+</style></head>
+<body><main><header><p class="label">Implementation review</p><h1>Update profile card image and link to match website copy</h1></header>
+
+<section class="overview" aria-label="Project proof and compared revisions">
+<div><h2>Project test proof</h2><ul class="proof"><li><strong class="unavailable">Unavailable</strong><p>No shared project workspace is configured.</p></li></ul></div>
+<div><h2>Compared revisions</h2><dl><dt>Change head</dt><dd><code>5ffe04719d26d755e952380f09dcef345c324612</code></dd><dt>Change base</dt><dd><code>b195e1ddd112a10301fe8f8b6dc9c443487712dc</code></dd><dt>Test policy revision</dt><dd>Unrecorded</dd></dl><p class="muted diff">2 files changed, 2 insertions(+), 2 deletions(-)</p></div>
+</section>
+<section class="overview" aria-label="Reported evidence">
+<div><h2>Reported acceptance</h2><p class="scope">Matches compared revisions</p>
+<p>3 passed</p></div>
+<div><h2>Cold review</h2><p class="scope">Matches compared revisions</p><p>APPROVE</p></div>
+</section>
+<section><h2>Browser proof</h2><dl><dt>Browser tested commit</dt><dd><code>5ffe04719d26d755e952380f09dcef345c324612</code></dd></dl><p>1 passed</p></section>
+<section><h2>Reported outcome</h2><p class="intent">Replace the outdated two-bubble profile card image on uid4oe/uid4oe with a transparent 2x Retina blue glass card matching the updated website copy, and link to the canonical https://uid4oe.dev domain.</p><p>README.md links to https://uid4oe.dev with accessible alt text and renders a transparent 1000x564 2x Retina blue glass card displaying the updated website copy cleanly on GitHub Light and Dark themes.</p></section>
+<section><h2>Passing reported checks</h2><p class="scope">Matches compared revisions</p><ul class="entries"><li><span class="result passed">passed</span><strong>RGBA border alpha check</strong><p>Verified 1000x564 RGBA hi.png reaches alpha=0 along top, bottom, left, and right outer edges.</p></li><li><span class="result passed">passed</span><strong>GitHub Light and Dark visual preview</strong><p>Verified transparent card legibility, unclipped shadow fade, and copy parity at width=480 on #ffffff and #0d1117 backgrounds.</p></li><li><span class="result passed">passed</span><strong>Canonical URL and diff hygiene</strong><p>Verified https://uid4oe.dev returns HTTP/2 200 and git diff --check passed cleanly with Recent Projects untouched.</p></li></ul></section>
+<section><h2>Passing browser checks</h2><dl><dt>Browser tested commit</dt><dd><code>5ffe04719d26d755e952380f09dcef345c324612</code></dd></dl><ul class="entries"><li><span class="result passed">passed</span><strong>s1: Zero-clipping transparent 2x profile card on GitHub Light and GitHub Dark backgrounds</strong><p>1000x564 RGBA PNG has max_alpha=0 on top, bottom, left, and right edges; floats seamlessly on both #ffffff and #0d1117 with exact website copy and zero shadow clipping. [screenshots: /private/tmp/uid4oe-profile.iFif93/github-preview.png]</p></li></ul></section>
+<section><h2>Review findings and dispositions</h2><p class="scope">Matches compared revisions</p><ul class="entries"><li><strong>Round 1 cold review found bottom and side drop-shadow clipping (alpha=7/255 at y=447) on light backgrounds and a straight apostrophe in the README alt text.</strong><p>Fixed in 5ffe047 by expanding transparent canvas padding to 1000x564 (max_alpha=0 on all four edges), matching the typographic apostrophe in README.md, re-verifying the light/dark preview, and passing a fresh post-fix cold review (APPROVE).</p></li></ul></section>
+<section><h2>Implementation</h2>
+<ul><li>Replaced hi.png with a 1000x564 transparent RGBA PNG rendered from the site&#39;s blue glass card design and updated copy.</li><li>Updated README.md to link to https://uid4oe.dev, display the card at width=480, and include matching alt text while keeping the Recent Projects table untouched.</li></ul>
+<h3>Before</h3><p>README.md linked to https://hi.uid4oe.dev and rendered an outdated two-bubble hi.png with legacy role and stack pills and no alt text.</p>
+<h3>Approach and trade-offs</h3><p>Used a transparent RGBA PNG with sufficient drop-shadow margin so a single image floats cleanly on both GitHub Light and GitHub Dark without adding theme-specific image files.</p>
+<h3>Scope and decisions</h3><ul><li>Expanded the transparent canvas to 1000x564 so all four outer borders decay completely to alpha=0 with no visible shadow cutoff.</li></ul></section>
+</main></body></html>
