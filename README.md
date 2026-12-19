@@ -4,9 +4,6 @@
   </a>
 </h3>
 
-
----
-
 ### Recent Projects
 
 | | Project | Description |
