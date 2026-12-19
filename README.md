@@ -1,6 +1,6 @@
 <h3 align="center">
-  <a href="https://hi.uid4oe.dev">
-    <img src="hi.png" width="450">
+  <a href="https://uid4oe.dev">
+    <img src="hi.png" width="450" alt="Hi, I'm Oggy. I like building. I turn ideas into reality through fast iterations, custom harnesses, and systems that compound.">
   </a>
 </h3>
 
